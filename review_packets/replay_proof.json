@@ -1,0 +1,57 @@
+{
+  "replay_validation": {
+    "ttg": {
+      "trace_id": "ttg_trace_1743328800.000",
+      "original_execution_id": "exec_374bdb8b39a235c4",
+      "replay_execution_id": "exec_374bdb8b39a235c4",
+      "replay_timestamp": "2026-03-30T10:05:00.000000+00:00",
+      "hash_comparison": {
+        "input_hash": {
+          "original": "17f5ddb82f75d26128dd27ab76ae9f921fa10edaea116f2e22cc1501e4c5ae04",
+          "replay": "17f5ddb82f75d26128dd27ab76ae9f921fa10edaea116f2e22cc1501e4c5ae04",
+          "match": true
+        },
+        "output_hash": {
+          "original": "cecfdc9624bdcc8e2a76eb1c52ce23a40126dde2d26cc2b53110265258bf79ef",
+          "replay": "cecfdc9624bdcc8e2a76eb1c52ce23a40126dde2d26cc2b53110265258bf79ef",
+          "match": true
+        },
+        "semantic_hash": {
+          "original": "b99995b7ad2fb6519526be975b2ff2b1704bb61aac20daaefed620b3c9a07584",
+          "replay": "b99995b7ad2fb6519526be975b2ff2b1704bb61aac20daaefed620b3c9a07584",
+          "match": true
+        }
+      },
+      "determinism_score": 1.0,
+      "replay_status": "PASS"
+    },
+    "ttv": {
+      "trace_id": "ttv_trace_1743329100.000",
+      "original_execution_id": "exec_d122cc50ab4c0a88",
+      "replay_execution_id": "exec_d122cc50ab4c0a88",
+      "replay_timestamp": "2026-03-30T10:05:00.000000+00:00",
+      "hash_comparison": {
+        "input_hash": {
+          "original": "567b37bfa79f8ac99dd7b8b31533966d6a3e33ea20b2b10132fd8fce6d9515a6",
+          "replay": "567b37bfa79f8ac99dd7b8b31533966d6a3e33ea20b2b10132fd8fce6d9515a6",
+          "match": true
+        },
+        "output_hash": {
+          "original": "6cada48487901dd4e990e0483465e3b915b71621465f46fa90195cf0ee54aafd",
+          "replay": "6cada48487901dd4e990e0483465e3b915b71621465f46fa90195cf0ee54aafd",
+          "match": true
+        },
+        "semantic_hash": {
+          "original": "ab9bf72392ba300241d12f8ee8d469ed19cb62012c7d97483775f7d17a8a1172",
+          "replay": "ab9bf72392ba300241d12f8ee8d469ed19cb62012c7d97483775f7d17a8a1172",
+          "match": true
+        }
+      },
+      "determinism_score": 1.0,
+      "replay_status": "PASS"
+    }
+  },
+  "overall_determinism": 1.0,
+  "all_replays_passed": true,
+  "validated_at": "2026-03-30T10:05:00.000000+00:00"
+}

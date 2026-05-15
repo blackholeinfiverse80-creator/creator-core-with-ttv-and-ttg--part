@@ -1,0 +1,23 @@
+{
+  "tantra_compliant": true,
+  "system_boundaries": "enforced",
+  "validated_at": "2026-03-30T10:00:00.000000+00:00",
+  "component_checks": {
+    "prompt_runner_accessible": true,
+    "bhiv_core_accessible": true,
+    "bucket_accessible": true
+  },
+  "isolation_checks": {
+    "ttg_requires_core": true,
+    "ttv_requires_core": true,
+    "creator_core_cannot_bypass_core": true,
+    "adapters_are_external_to_core": true,
+    "bucket_is_storage_only": true
+  },
+  "pipeline_flow_enforced": {
+    "ttg_flow": "TTG Input → Normalizer → Prompt Runner → BHIV Core → TTG Adapter → Output",
+    "ttv_flow": "TTV Input → Normalizer → Prompt Runner → BHIV Core → TTV Adapter → Output",
+    "bypass_attempts_blocked": true,
+    "direct_execution_blocked": true
+  }
+}

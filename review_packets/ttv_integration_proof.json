@@ -1,0 +1,176 @@
+{
+  "status": "success",
+  "product": "ttv",
+  "trace_id": "ttv_trace_1743329100.000",
+  "ttv_output": {
+    "video_script": {
+      "title": "Python Programming Basics",
+      "narration": "Welcome to Python Programming Basics. In this tutorial, we will cover variables, data types, loops, and functions — everything you need to start coding in Python today.",
+      "scenes": [
+        {
+          "id": 1,
+          "timestamp": "0:00",
+          "description": "Intro animation with Python logo",
+          "duration_sec": 5
+        },
+        {
+          "id": 2,
+          "timestamp": "0:05",
+          "description": "Variables and data types explanation",
+          "duration_sec": 60
+        },
+        {
+          "id": 3,
+          "timestamp": "1:05",
+          "description": "Control flow — if/else and loops",
+          "duration_sec": 90
+        },
+        {
+          "id": 4,
+          "timestamp": "2:35",
+          "description": "Functions and reusability",
+          "duration_sec": 90
+        },
+        {
+          "id": 5,
+          "timestamp": "4:05",
+          "description": "Live code demo",
+          "duration_sec": 45
+        },
+        {
+          "id": 6,
+          "timestamp": "4:50",
+          "description": "Outro and next steps",
+          "duration_sec": 10
+        }
+      ],
+      "dialogue": [
+        {
+          "scene": 1,
+          "text": "Let's learn Python — the world's most beginner-friendly language."
+        },
+        {
+          "scene": 2,
+          "text": "A variable stores data. For example: name = 'Alice'"
+        },
+        {
+          "scene": 3,
+          "text": "Use if/else to make decisions, and for loops to repeat actions."
+        },
+        {
+          "scene": 4,
+          "text": "Functions let you reuse code. Define once, call anywhere."
+        }
+      ],
+      "captions": [
+        {
+          "timestamp": "0:00",
+          "text": "Python Programming Basics"
+        },
+        {
+          "timestamp": "0:05",
+          "text": "Variables store data"
+        },
+        {
+          "timestamp": "1:05",
+          "text": "Control flow with if/else"
+        },
+        {
+          "timestamp": "2:35",
+          "text": "Functions = reusable code"
+        },
+        {
+          "timestamp": "4:50",
+          "text": "You're ready to code!"
+        }
+      ]
+    },
+    "audio_requirements": {
+      "voice_type": "professional",
+      "background_music": "upbeat_lo_fi",
+      "sound_effects": [
+        "keyboard_typing",
+        "success_chime"
+      ],
+      "audio_style": "clear_narration"
+    },
+    "visual_elements": {
+      "style": "animated",
+      "animations": [
+        "code_typing_effect",
+        "highlight_syntax",
+        "slide_transitions"
+      ],
+      "transitions": [
+        "fade",
+        "slide_left",
+        "zoom_in"
+      ],
+      "graphics": [
+        "python_logo",
+        "code_snippets",
+        "flowcharts"
+      ],
+      "text_overlays": [
+        "variable names",
+        "function signatures",
+        "output results"
+      ]
+    },
+    "timeline": [
+      {
+        "timestamp": "0:00",
+        "event": "intro"
+      },
+      {
+        "timestamp": "0:05",
+        "event": "variables_section"
+      },
+      {
+        "timestamp": "1:05",
+        "event": "control_flow_section"
+      },
+      {
+        "timestamp": "2:35",
+        "event": "functions_section"
+      },
+      {
+        "timestamp": "4:05",
+        "event": "live_demo"
+      },
+      {
+        "timestamp": "4:50",
+        "event": "outro"
+      }
+    ],
+    "metadata": {
+      "execution_id": "exec_d122cc50ab4c0a88",
+      "trace_id": "ttv_trace_1743329100.000",
+      "timestamp": "2026-03-30T10:00:00.000000+00:00",
+      "status": "success"
+    }
+  },
+  "artifact_chain": {
+    "A1_instruction": "instruction_f022fd75",
+    "A2_blueprint": "blueprint_3807d4a1",
+    "A3_execution": "execution_exec_d122cc50ab4c0a88",
+    "A4_result": "result_af780a30",
+    "execution_id": "exec_d122cc50ab4c0a88",
+    "input_hash": "567b37bfa79f8ac99dd7b8b31533966d6a3e33ea20b2b10132fd8fce6d9515a6",
+    "output_hash": "6cada48487901dd4e990e0483465e3b915b71621465f46fa90195cf0ee54aafd",
+    "semantic_hash": "ab9bf72392ba300241d12f8ee8d469ed19cb62012c7d97483775f7d17a8a1172",
+    "timestamp": "2026-03-30T10:00:00.000000+00:00"
+  },
+  "pipeline_metadata": {
+    "original_input": {
+      "video_type": "tutorial",
+      "topic": "Python programming basics",
+      "duration": "5min",
+      "style": "animated",
+      "voice": "professional",
+      "description": "Create a beginner-friendly Python tutorial video"
+    },
+    "unified_prompt": "Create a beginner-friendly Python tutorial video about Python programming basics with 5min duration in animated style using professional voice",
+    "timestamp": "2026-03-30T10:00:00.000000+00:00"
+  }
+}

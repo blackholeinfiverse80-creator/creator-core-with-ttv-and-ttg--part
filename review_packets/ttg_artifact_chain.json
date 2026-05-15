@@ -1,0 +1,305 @@
+{
+  "trace_id": "ttg_trace_1743328800.000",
+  "product": "ttg",
+  "created_at": "2026-03-30T10:00:00.000000+00:00",
+  "artifacts": [
+    {
+      "artifact_id": "instruction_b2f65509",
+      "artifact_type": "instruction",
+      "trace_id": "ttg_trace_1743328800.000",
+      "timestamp": "2026-03-30T10:00:00.000000+00:00",
+      "data": {
+        "prompt": "Create a dungeon crawler game with magic system with fantasy theme for 2 player(s) at medium difficulty level",
+        "module": "creator",
+        "intent": "generate",
+        "topic": "dungeon crawler game with magic system",
+        "tasks": [
+          "design game mechanics",
+          "define magic system rules",
+          "create level progression",
+          "define player actions",
+          "specify asset requirements"
+        ],
+        "output_format": "json",
+        "product_context": "creator_core"
+      },
+      "metadata": {
+        "size_bytes": 425,
+        "schema_version": "1.0.0"
+      }
+    },
+    {
+      "artifact_id": "blueprint_b5bf1afb",
+      "artifact_type": "blueprint",
+      "trace_id": "ttg_trace_1743328800.000",
+      "timestamp": "2026-03-30T10:00:00.000000+00:00",
+      "data": {
+        "blueprint_id": "blueprint_b5bf1afb",
+        "target_product": "ttg",
+        "payload": {
+          "module": "creator",
+          "intent": "generate",
+          "instruction": {
+            "prompt": "Create a dungeon crawler game with magic system with fantasy theme for 2 player(s) at medium difficulty level",
+            "module": "creator",
+            "intent": "generate",
+            "topic": "dungeon crawler game with magic system",
+            "tasks": [
+              "design game mechanics",
+              "define magic system rules",
+              "create level progression",
+              "define player actions",
+              "specify asset requirements"
+            ],
+            "output_format": "json",
+            "product_context": "creator_core"
+          }
+        },
+        "schema_version": "1.0.0"
+      },
+      "metadata": {
+        "size_bytes": 588,
+        "schema_version": "1.0.0"
+      }
+    },
+    {
+      "artifact_id": "execution_exec_374bdb8b39a235c4",
+      "artifact_type": "execution",
+      "trace_id": "ttg_trace_1743328800.000",
+      "timestamp": "2026-03-30T10:00:00.000000+00:00",
+      "data": {
+        "execution_id": "exec_374bdb8b39a235c4",
+        "module_id": "creator",
+        "intent": "generate",
+        "input_hash": "17f5ddb82f75d26128dd27ab76ae9f921fa10edaea116f2e22cc1501e4c5ae04",
+        "output_hash": "cecfdc9624bdcc8e2a76eb1c52ce23a40126dde2d26cc2b53110265258bf79ef",
+        "semantic_hash": "b99995b7ad2fb6519526be975b2ff2b1704bb61aac20daaefed620b3c9a07584",
+        "status": "success",
+        "result": {
+          "title": "Dungeon of the Arcane",
+          "description": "A 2-player fantasy dungeon crawler featuring a deep magic system with elemental spells, rune crafting, and arcane progression trees.",
+          "genre": "adventure",
+          "mechanics": [
+            "turn-based combat with action points",
+            "spell casting via rune combinations",
+            "cooperative dungeon exploration",
+            "loot and equipment system"
+          ],
+          "objectives": [
+            "defeat the Arcane Overlord on floor 10",
+            "collect all 5 elemental rune shards",
+            "unlock the hidden magic vault"
+          ],
+          "levels": [
+            {
+              "id": 1,
+              "name": "Entrance Hall",
+              "difficulty": "easy",
+              "enemies": [
+                "goblin",
+                "skeleton"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Crystal Caverns",
+              "difficulty": "medium",
+              "enemies": [
+                "crystal golem",
+                "mage"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Arcane Sanctum",
+              "difficulty": "hard",
+              "enemies": [
+                "arcane guardian",
+                "lich"
+              ]
+            }
+          ],
+          "progression": {
+            "xp_per_level": 1000,
+            "max_level": 20,
+            "skill_trees": [
+              "warrior",
+              "mage",
+              "rogue"
+            ]
+          },
+          "difficulty_curve": "progressive",
+          "player_actions": [
+            "move",
+            "attack",
+            "cast_spell",
+            "use_item",
+            "interact",
+            "dodge"
+          ],
+          "characters": [
+            {
+              "name": "Arcane Warrior",
+              "class": "fighter-mage",
+              "abilities": [
+                "sword_slash",
+                "fire_bolt"
+              ]
+            },
+            {
+              "name": "Shadow Rogue",
+              "class": "stealth-mage",
+              "abilities": [
+                "backstab",
+                "shadow_step"
+              ]
+            }
+          ],
+          "environments": [
+            "dungeon_stone",
+            "crystal_cave",
+            "arcane_library",
+            "boss_chamber"
+          ],
+          "items": [
+            "health_potion",
+            "mana_crystal",
+            "rune_shard",
+            "enchanted_sword",
+            "spell_tome"
+          ],
+          "audio": {
+            "theme": "dark_fantasy_orchestral",
+            "combat": "intense_drums",
+            "ambient": "cave_echoes"
+          }
+        }
+      },
+      "metadata": {
+        "size_bytes": 1871,
+        "schema_version": "1.0.0"
+      }
+    },
+    {
+      "artifact_id": "result_7e531c46",
+      "artifact_type": "result",
+      "trace_id": "ttg_trace_1743328800.000",
+      "timestamp": "2026-03-30T10:00:00.000000+00:00",
+      "data": {
+        "game_content": {
+          "title": "Dungeon of the Arcane",
+          "description": "A 2-player fantasy dungeon crawler featuring a deep magic system with elemental spells, rune crafting, and arcane progression trees.",
+          "genre": "adventure",
+          "mechanics": [
+            "turn-based combat with action points",
+            "spell casting via rune combinations",
+            "cooperative dungeon exploration",
+            "loot and equipment system"
+          ],
+          "objectives": [
+            "defeat the Arcane Overlord on floor 10",
+            "collect all 5 elemental rune shards",
+            "unlock the hidden magic vault"
+          ]
+        },
+        "gameplay_structure": {
+          "levels": [
+            {
+              "id": 1,
+              "name": "Entrance Hall",
+              "difficulty": "easy",
+              "enemies": [
+                "goblin",
+                "skeleton"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Crystal Caverns",
+              "difficulty": "medium",
+              "enemies": [
+                "crystal golem",
+                "mage"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Arcane Sanctum",
+              "difficulty": "hard",
+              "enemies": [
+                "arcane guardian",
+                "lich"
+              ]
+            }
+          ],
+          "progression": {
+            "xp_per_level": 1000,
+            "max_level": 20,
+            "skill_trees": [
+              "warrior",
+              "mage",
+              "rogue"
+            ]
+          },
+          "difficulty_curve": "progressive",
+          "player_actions": [
+            "move",
+            "attack",
+            "cast_spell",
+            "use_item",
+            "interact",
+            "dodge"
+          ]
+        },
+        "assets": {
+          "characters": [
+            {
+              "name": "Arcane Warrior",
+              "class": "fighter-mage",
+              "abilities": [
+                "sword_slash",
+                "fire_bolt"
+              ]
+            },
+            {
+              "name": "Shadow Rogue",
+              "class": "stealth-mage",
+              "abilities": [
+                "backstab",
+                "shadow_step"
+              ]
+            }
+          ],
+          "environments": [
+            "dungeon_stone",
+            "crystal_cave",
+            "arcane_library",
+            "boss_chamber"
+          ],
+          "items": [
+            "health_potion",
+            "mana_crystal",
+            "rune_shard",
+            "enchanted_sword",
+            "spell_tome"
+          ],
+          "audio": {
+            "theme": "dark_fantasy_orchestral",
+            "combat": "intense_drums",
+            "ambient": "cave_echoes"
+          }
+        },
+        "metadata": {
+          "execution_id": "exec_374bdb8b39a235c4",
+          "trace_id": "ttg_trace_1743328800.000",
+          "timestamp": "2026-03-30T10:00:00.000000+00:00",
+          "status": "success"
+        }
+      },
+      "metadata": {
+        "size_bytes": 1720,
+        "schema_version": "1.0.0"
+      }
+    }
+  ]
+}
